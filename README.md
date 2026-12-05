@@ -13,6 +13,14 @@ an endorsed standard implementation, or a safety certification. The legacy
 No purchased standards, book text, tables, figures, worked examples or external
 engine source are distributed. [Rights review](docs/COPYRIGHT_REVIEW.md).
 
+<!-- readme-navigation:start -->
+**On this page**
+
+- **Scope** · [Model map](#model-map) · [Three different dense-gas routes](#three-different-dense-gas-routes)
+- **Getting started** · [Start here](#start-here) · [Examples and interoperability](#examples-and-interoperability)
+- **License and citation** · [License and citation](#license-and-citation)
+<!-- readme-navigation:end -->
+
 ## Start here
 
 ```bash
